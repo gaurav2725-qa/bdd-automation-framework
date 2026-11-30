@@ -6,14 +6,16 @@ Java-based BDD API test project using Maven, Cucumber/TestNG, REST Assured, and 
 
 - Java 17
 - Maven
-- An API key accepted by the configured ReqRes test API
 
 ## Configuration
 
-Set `API_KEY` in your shell before running tests. Java reads process environment
+The default suite starts a local WireMock API fixture automatically; no network
+access or API key is required. To run against a real API, set `BASE_URL` to its
+root URL and, if required, `API_KEY` in the shell. Java reads process environment
 variables directly; copying `.env.example` to `.env` does not load it automatically.
 
 ```powershell
+$env:BASE_URL = "https://your-api.example"
 $env:API_KEY = "<your API key>"
 ```
 
