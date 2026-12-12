@@ -2,6 +2,20 @@
 
 Java-based BDD API test project using Maven, Cucumber/TestNG, REST Assured, and Allure.
 
+## Description and workflow
+
+**Description:** A Java API testing project that connects Cucumber BDD scenarios with TestNG, REST Assured,
+WireMock, and Allure.
+
+**Workflow:**
+1. Cucumber reads the feature scenarios and dispatches their step definitions.
+2. Step definitions use REST Assured against the automatically started local WireMock API
+   fixture.
+3. TestNG runs the suite and Allure results are written to `allure-results/`.
+
+**Run and validate:** Run `mvn clean test` for the local fixture suite. No external API or
+   API key is required.
+
 ## Requirements
 
 - Java 17
